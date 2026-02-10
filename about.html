@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Lumina</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#4F46E5', // Indigo 600
+                        secondary: '#ec4899', // Pink 500
+                        dark: '#0f172a', // Slate 900
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #4F46E5, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <!-- Navbar (Consistent) -->
+    <nav class="fixed w-full z-50 transition-all duration-300 glass" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer"
+                    onclick="window.location.href='index.html'">
+                    <div
+                        class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center text-white font-bold text-xl">
+                        L</div>
+                    <span class="font-bold text-2xl tracking-tight text-gray-900">Lumina</span>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-500 hover:text-primary font-medium transition">Home</a>
+                    <a href="about.html" class="text-gray-900 hover:text-primary font-medium transition">About</a>
+                    <a href="courses.html" class="text-gray-500 hover:text-primary font-medium transition">Courses</a>
+                    <a href="login.html" class="text-gray-500 hover:text-primary font-medium transition">Login</a>
+                    <a href="admin-login.html"
+                        class="bg-gray-900 text-white px-5 py-2.5 rounded-full hover:bg-gray-800 transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">Admin
+                        Portal</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button focus:outline-none">
+                        <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="mobile-menu hidden md:hidden glass bg-white/95 absolute w-full border-t border-gray-100">
+            <a href="index.html" class="block py-4 px-6 text-sm hover:bg-gray-50 text-gray-600">Home</a>
+            <a href="about.html" class="block py-4 px-6 text-sm hover:bg-gray-50 text-gray-900 font-medium">About</a>
+            <a href="courses.html" class="block py-4 px-6 text-sm hover:bg-gray-50 text-gray-600">Courses</a>
+            <a href="login.html" class="block py-4 px-6 text-sm hover:bg-gray-50 text-gray-600">Login</a>
+            <a href="admin-login.html" class="block py-4 px-6 text-sm hover:bg-gray-50 text-primary font-semibold">Admin
+                Portal</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="pt-32 pb-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Empowering Education <br> <span
+                    class="gradient-text">Through Technology</span></h1>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">We are dedicated to making high-quality education
+                accessible to everyone, everywhere. Join us in shaping the future of learning.</p>
+        </div>
+    </header>
+
+    <!-- Mission & Vision -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Team working" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-primary/10"></div>
+                </div>
+                <div>
+                    <div class="mb-10">
+                        <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Mission</h2>
+                        <p class="text-gray-600 leading-relaxed">
+                            To create a global learning community where anyone can acquire new skills and transform
+                            their lives through education. We believe in the power of knowledge and its ability to
+                            bridge gaps and create opportunities.
+                        </p>
+                    </div>
+                    <div>
+                        <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Vision</h2>
+                        <p class="text-gray-600 leading-relaxed">
+                            A world where access to quality education is not a privilege but a universal right. We
+                            strive to build the most engaging and effective learning platform in the world.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-primary mb-2">10k+</div>
+                    <div class="text-gray-500">Students</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-primary mb-2">200+</div>
+                    <div class="text-gray-500">Courses</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-primary mb-2">50+</div>
+                    <div class="text-gray-500">Instructors</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-primary mb-2">4.8</div>
+                    <div class="text-gray-500">Average Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Meet Our Team</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Member 1 -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition text-center">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80"
+                        alt="CEO" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900">Dr. Sarah Johnson</h3>
+                    <p class="text-primary font-medium mb-2">CEO & Founder</p>
+                    <p class="text-gray-500 text-sm">Former Professor at Stanford with a passion for ed-tech.</p>
+                </div>
+                <!-- Member 2 -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition text-center">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80"
+                        alt="CTO" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900">Michael Chen</h3>
+                    <p class="text-primary font-medium mb-2">CTO</p>
+                    <p class="text-gray-500 text-sm">Tech visionary leading our platform development.</p>
+                </div>
+                <!-- Member 3 -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition text-center">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80"
+                        alt="Head of Content" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900">Emily Davis</h3>
+                    <p class="text-primary font-medium mb-2">Head of Education</p>
+                    <p class="text-gray-500 text-sm">Ensuring the highest quality curriculum standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Consistent) -->
+    <footer class="bg-gray-900 text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm">© 2024 Lumina Inc. All rights reserved.</p>
+                <div class="flex gap-4">
+                    <a href="index.html" class="text-gray-400 hover:text-white">Home</a>
+                    <a href="#" class="text-gray-400 hover:text-white">Privacy</a>
+                    <a href="#" class="text-gray-400 hover:text-white">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.querySelector("button.mobile-menu-button");
+        const menu = document.querySelector(".mobile-menu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Lumina</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#6366f1', // Indigo 500
+                        secondary: '#818cf8', // Indigo 400
+                        dark: '#0f172a',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-panel {
+            background: rgba(30, 41, 59, 0.7);
+            /* Darker slate */
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .input-dark {
+            background: rgba(15, 23, 42, 0.6);
+            border-color: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+
+        .input-dark::placeholder {
+            color: #94a3b8;
+            /* Slate 400 */
+        }
+
+        .input-dark:focus {
+            background: rgba(15, 23, 42, 0.9);
+            border-color: #6366f1;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-950 h-screen w-full flex items-center justify-center relative overflow-hidden">
+
+    <!-- Background Elements -->
+    <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+        <div
+            class="absolute top-[10%] left-[20%] w-[50vh] h-[50vh] rounded-full bg-indigo-500/10 blur-3xl animate-pulse">
+        </div>
+        <div class="absolute bottom-[10%] right-[20%] w-[50vh] h-[50vh] rounded-full bg-cyan-500/10 blur-3xl animate-pulse"
+            style="animation-delay: 2s"></div>
+    </div>
+
+    <div class="glass-panel w-full max-w-md p-8 md:p-10 rounded-3xl shadow-2xl mx-4 border border-slate-800">
+        <div class="text-center mb-8">
+            <div
+                class="inline-flex items-center justify-center w-12 h-12 bg-white/10 rounded-xl text-indigo-400 font-bold text-2xl mb-4 border border-white/10">
+                L</div>
+            <h2 class="text-3xl font-bold text-white mb-2">Admin Portal</h2>
+            <p class="text-slate-400">Secure access for administrators.</p>
+        </div>
+
+        <form onsubmit="event.preventDefault(); window.location.href='index.html';" class="space-y-6">
+            <div>
+                <label for="email" class="block text-sm font-medium text-slate-300 mb-2">Admin ID / Email</label>
+                <div class="relative">
+                    <input type="email" id="email"
+                        class="w-full pl-10 pr-4 py-3 rounded-xl border input-dark focus:outline-none focus:ring-2 focus:ring-primary/50 transition"
+                        placeholder="admin@lumina.edu" required>
+                    <svg class="w-5 h-5 text-slate-500 absolute left-3 top-3.5" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                    </svg>
+                </div>
+            </div>
+
+            <div>
+                <label for="password" class="block text-sm font-medium text-slate-300 mb-2">Password</label>
+                <div class="relative">
+                    <input type="password" id="password"
+                        class="w-full pl-10 pr-4 py-3 rounded-xl border input-dark focus:outline-none focus:ring-2 focus:ring-primary/50 transition"
+                        placeholder="••••••••" required>
+                    <svg class="w-5 h-5 text-slate-500 absolute left-3 top-3.5" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z">
+                        </path>
+                    </svg>
+                </div>
+            </div>
+
+            <button type="submit"
+                class="w-full py-3.5 bg-indigo-600 text-white rounded-xl font-semibold shadow-lg hover:bg-indigo-500 hover:shadow-indigo-500/20 transition transform hover:-translate-y-0.5">
+                Login to Dashboard
+            </button>
+        </form>
+
+        <div class="text-center mt-8">
+            <a href="index.html" class="text-xs text-slate-500 hover:text-slate-300 transition">&larr; Back to Main
+                Site</a>
+        </div>
+    </div>
+
+</body>
+
+</html>
